@@ -1,0 +1,23 @@
+{
+  "title": "Kubernetes Troubleshooting Challenge",
+  "description": "Diagnose and fix four broken layers in a web application deployment.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "setup.sh"
+    },
+    "steps": [
+      {
+        "title": "Fix the Broken Application",
+        "text": "step1.md",
+        "verify": "verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
