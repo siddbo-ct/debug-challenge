@@ -1,0 +1,23 @@
+{
+  "title": "Kubernetes Production Incidents: Taints, Secrets, OOM & RBAC",
+  "description": "Troubleshoot node taints, Secret mounts, OOMKilled containers, and ServiceAccount RBAC permissions.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "setup.sh"
+    },
+    "steps": [
+      {
+        "title": "Stabilize the Production Namespace",
+        "text": "step1.md",
+        "verify": "verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes"
+  }
+}
