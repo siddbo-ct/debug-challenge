@@ -1,4 +1,4 @@
-# Session Finished
-If you clicked **Check** and received the green **Verification passed** message, your fixes for the storage binding, readiness probe, and service selector are verified!
+# Scenario Ended
+If you clicked **Skip**, your fixes were **not** validated.
 
-If you clicked **Continue** without running **Check**, go back to **Step 1** and click **Check** to validate your cluster state.
+To prove completion, click **BACK** and click **Check** until you see the green **Verification passed** message.
