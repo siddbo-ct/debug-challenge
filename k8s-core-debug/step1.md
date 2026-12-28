@@ -8,4 +8,4 @@ Investigate the `core-debug` namespace and fix all four issues preventing `front
 Test connectivity with:
 `kubectl exec -n core-debug deploy/frontend-web -- curl -sI --max-time 3 http://backend-svc`
 
-> **Important:** Click the **Check** button below to run automated validation. Clicking **Continue** without passing **Check** will skip validation and will not verify your fixes.
+> **Important:** Click the **Check** button below to run automated validation. Clicking **Skip** without passing **Check** will skip validation and will not verify your fixes.
